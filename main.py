@@ -1,4 +1,4 @@
-# Project Name : Intelligent Document Question Answering System
+# Project Name : AskMyDoc - Intelligent Document Question Answering System
 #                using RAG and Large Language Models
 #
 # Author       : Sejal Mahadev Sukande
@@ -147,7 +147,7 @@ def search_relevant_chunks(question, chunks, index, embedding_model, top_k=3):
 
 def ask_llm(question, context):
     prompt = f"""
-You are an intelligent document question answering assistant created for work purpose.
+You are an intelligent document question answering assistant.
 
 Project:
 Intelligent Document Question Answering System using RAG and Large Language Models.
@@ -238,27 +238,24 @@ def show_project_flow():
 # =========================================================
 
 st.set_page_config(
-    page_title="Intelligent Document Q&A System",
+    page_title="AskMyDoc - Document Q&A System",
     page_icon="📘",
     layout="wide"
 )
 
 
-# ------------------ Custom Branding CSS ------------------
+# ------------------ Custom CSS ------------------
 
 st.markdown("""
 <style>
 
 /* Main Background */
-
 .stApp {
     background: linear-gradient(to right, #0f172a, #1e293b);
     color: white;
 }
 
-
 /* Main Title */
-
 .main-title {
     font-size: 42px;
     font-weight: bold;
@@ -268,21 +265,17 @@ st.markdown("""
     margin-top: 10px;
 }
 
-
 /* Project Subtitle */
-
 .sub-title {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: bold;
     color: #facc15;
     text-align: center;
     margin-bottom: 20px;
 }
 
-
-/* Branding Information Box */
-
-.brand-box {
+/* Info Box */
+.info-box {
     background: linear-gradient(to right, #1e3a8a, #2563eb);
     color: white;
     border-left: 8px solid #facc15;
@@ -293,24 +286,18 @@ st.markdown("""
     font-size: 17px;
 }
 
-
 /* Sidebar */
-
 section[data-testid="stSidebar"] {
     background-color: #111827;
     color: white;
 }
 
-
 /* Headers */
-
 h1, h2, h3 {
     color: #38bdf8 !important;
 }
 
-
 /* Buttons */
-
 .stButton>button {
     background-color: #2563eb;
     color: white;
@@ -325,33 +312,25 @@ h1, h2, h3 {
     color: #facc15;
 }
 
-
 /* Text Input */
-
 .stTextInput input {
     background-color: #f8fafc;
     color: black;
 }
 
-
 /* Text Area */
-
 .stTextArea textarea {
     background-color: #f8fafc;
     color: black;
 }
 
-
 /* Success Message */
-
 .stSuccess {
     background-color: #14532d;
     color: white;
 }
 
-
 /* Footer */
-
 .footer {
     text-align: center;
     color: #cbd5e1;
@@ -364,36 +343,18 @@ h1, h2, h3 {
 
 st.markdown("""
 <style>
-
-/* Hide Deploy Button */
-[data-testid="stToolbar"] {
-    visibility: hidden;
-    height: 0%;
-    position: fixed;
-}
-
-/* Hide Main Menu */
-#MainMenu {
-    visibility: hidden;
-}
-
-/* Hide Footer */
-footer {
-    visibility: hidden;
-}
-
-/* Hide Header */
-header {
-    visibility: hidden;
-}
-
+[data-testid="stToolbar"] { visibility: hidden; height: 0%; position: fixed; }
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header { visibility: hidden; }
 </style>
 """, unsafe_allow_html=True)
+
 
 # ------------------ Header Section ------------------
 
 st.markdown(
-    '<div class="main-title">Marvellous Infosystems</div>',
+    '<div class="main-title">📘 AskMyDoc</div>',
     unsafe_allow_html=True
 )
 
@@ -403,20 +364,14 @@ st.markdown(
 )
 
 st.markdown("""
-<div class="brand-box">
-
-<b>Author:</b> sejal mahadev sukande <br><br>
-
+<div class="info-box">
+<b>Author:</b> Sejal Mahadev Sukande<br><br>
 <b>Date:</b> 09/05/2026<br><br>
-
 <b>Technology:</b><br>
-Python, Streamlit, PyPDF2, Sentence Transformers, FAISS, Ollama, Llama3<br><br>
-
-<b>Tagline:</b><br>
-आम्ही Technical संस्कार करतो !!!
-
+Python, Streamlit, PyPDF2, Sentence Transformers, FAISS, Ollama, Llama3
 </div>
 """, unsafe_allow_html=True)
+
 
 # ------------------ Sidebar Section ------------------
 
@@ -583,6 +538,6 @@ with tab3:
 st.markdown("""
 <div class="footer">
 <hr>
-Project developed by Sejal Mahadev Sukande | Date: 09/05/2026
+AskMyDoc | Developed by Sejal Mahadev Sukande | 2026
 </div>
 """, unsafe_allow_html=True)
