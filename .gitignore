@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Environment Variables
+.env
+*.env
+
+# PDF files (user uploads - don't commit these)
+*.pdf
+
+# FAISS index (built at runtime)
+*.index
+*.faiss
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+logs/
+
+# Model cache (sentence-transformers downloads here)
+.cache/
+models/
