@@ -66,7 +66,7 @@ Generate Final Answer
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/your-username/Document_Q-A_System.git
-cd Document_Q-A_System
+cd main.py
 ```
 
 ### 2. Install Dependencies
@@ -83,7 +83,8 @@ Keep this running in a separate terminal.
 
 ### 4. Run the App
 ```bash
-streamlit run 86_Marvellous_Intelligent_Document_Question_Answering_System.py
+streamlit run 
+ Intelligent_Document_Question_Answering_System.py
 ```
 
 ### 5. Use the App
